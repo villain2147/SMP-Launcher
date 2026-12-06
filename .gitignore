@@ -12,7 +12,6 @@ dist/
 *.pak
 *.dat
 *.bin
-*.html
 locales/
 resources/
 
