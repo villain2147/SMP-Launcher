@@ -1,0 +1,76 @@
+
+{
+  "manifestVersion": 1,
+  "minecraftVersion": "1.21.11",
+  "loader": "fabric",
+  "source": "modrinth",
+  "versionPolicy": {
+    "releaseOnly": true,
+    "exactGameVersion": true,
+    "automaticUpdates": true
+  },
+  "mods": [
+    {
+      "id": "fabric-api",
+      "name": "Fabric API",
+      "project": "fabric-api",
+      "required": true
+    },
+    {
+      "id": "iris",
+      "name": "Iris Shaders",
+      "project": "iris",
+      "required": true
+    },
+    {
+      "id": "sodium",
+      "name": "Sodium",
+      "project": "sodium",
+      "required": true
+    },
+    {
+      "id": "ferritecore",
+      "name": "FerriteCore",
+      "project": "ferrite-core",
+      "required": true
+    },
+    {
+      "id": "immediatelyfast",
+      "name": "ImmediatelyFast",
+      "project": "immediatelyfast",
+      "required": true
+    },
+    {
+      "id": "entityculling",
+      "name": "Entity Culling",
+      "project": "entityculling",
+      "required": true
+    },
+    {
+      "id": "modmenu",
+      "name": "Mod Menu",
+      "project": "modmenu",
+      "required": true
+    },
+    {
+      "id": "zoomify",
+      "name": "Zoomify",
+      "project": "zoomify",
+      "required": true
+    },
+    {
+      "id": "dynamic-fps",
+      "name": "Dynamic FPS",
+      "project": "dynamic-fps",
+      "required": true
+    }
+  ],
+  "shaderpacks": [
+    {
+      "id": "complementary-reimagined",
+      "name": "Complementary Reimagined",
+      "project": "complementary-reimagined",
+      "required": true
+    }
+  ]
+}

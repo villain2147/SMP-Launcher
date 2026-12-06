@@ -1,0 +1,60 @@
+{
+  "name": "smp-launcher",
+  "version": "1.0.0",
+  "description": "SMP Minecraft Launcher",
+  "main": "src/main.js",
+  "author": "Friends SMP",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^45.6.0",
+    "electron-builder": "^26.0.0"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^7.2.4",
+    "@xmcl/core": "^2.13.0",
+    "@xmcl/installer": "^5.4.0",
+    "@xmcl/user": "^4.4.2",
+    "electron-updater": "^6.8.11"
+  },
+  "build": {
+    "appId": "com.friendssmp.launcher",
+    "productName": "SMP-Launcher",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SMP-Launcher"
+    },
+    "publish": [
+  {
+    "provider": "github",
+    "owner": "villain2147",
+    "repo": "SMP-Launcher"
+  }
+]
+  },
+  "allowScripts": {
+    "electron-winstaller@5.4.0": true
+  }
+}

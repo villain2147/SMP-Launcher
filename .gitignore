@@ -1,0 +1,35 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+release/
+dist/
+
+# Electron generated files
+*.exe
+*.dll
+*.pak
+*.dat
+*.bin
+*.html
+locales/
+resources/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Electron runtime files
+vk_swiftshader_icd.json
