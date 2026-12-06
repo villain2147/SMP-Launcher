@@ -1,6 +1,6 @@
 {
   "name": "smp-launcher",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SMP Minecraft Launcher",
   "main": "src/main.js",
   "author": "Friends SMP",
